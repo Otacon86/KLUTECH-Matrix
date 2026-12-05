@@ -1,0 +1,5 @@
+*.obj
+*.err
+*.map
+*.sym
+*.lk1
